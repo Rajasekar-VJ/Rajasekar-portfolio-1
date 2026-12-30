@@ -1,0 +1,47 @@
+# R Rajasekar - Portfolio
+
+Website built with HTML and CSS. No build step.
+
+## Files
+- index.html - page content
+- style.css - colors and layout
+- script.js - pipeline replay, download and phone number (first lines)
+- resume-preview.png - resume image shown on the page
+- Rajasekar_Resume.pdf - used by the download button
+
+## Step 1: Test on your computer
+Unzip the folder and double-click index.html.
+
+## Step 2: Upload to GitHub
+1. Sign in at github.com and create a new **public** repository named `portfolio`.
+2. Click **uploading an existing file**.
+3. Drag in the files inside the folder (not the folder itself).
+4. Click **Commit changes**.
+
+Or with Git, from inside the folder:
+
+    git init
+    git add .
+    git commit -m "Add portfolio website"
+    git branch -M main
+    git remote add origin https://github.com/Rajasekar-VJ/portfolio.git
+    git push -u origin main
+
+## Step 3A: Deploy on Vercel (recommended)
+1. Go to vercel.com and choose **Continue with GitHub**.
+2. Click **Add New > Project** and import `portfolio`.
+3. Framework Preset: **Other**. Leave the build settings empty.
+4. Click **Deploy** and copy the live link.
+
+## Step 3B: Or use GitHub Pages
+1. In the repository, open **Settings > Pages**.
+2. Source: **Deploy from a branch**. Branch: **main**, folder: **/ (root)**. Save.
+3. After a few minutes the site is at https://rajasekar-vj.github.io/portfolio/
+
+## Keeping your current Vercel address
+Your resume links to https://rajasekar-portfolio-rajasekar.vercel.app. If you have the
+repository behind that site, replace its files with these (keep a copy of the old ones)
+and push. The address stays the same. Otherwise, put the new link on your resume.
+
+## Updating
+Edit index.html, commit and push. Vercel and GitHub Pages redeploy automatically.
