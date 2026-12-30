@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R Rajasekar | Junior DevOps Engineer</title>
+<meta name="claude:search" content="Portfolio website of R Rajasekar, a junior DevOps and AWS cloud engineer. Visitors can press Build Now to replay a six-stage CI/CD pipeline, explore projects and experience, and view or download the resume. Dark neon design with a glowing grid, aurora, interactive particles, tools orbiting in 3D style and a replayable pipeline.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="floor" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="glow" aria-hidden="true"></div>
+<div id="progress"></div>
+<header class="nav">
+  <a href="#top" class="logo">R. Rajasekar</a>
+  <nav><a href="#pipeline">Pipeline</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div>
+      <p class="tag"><i></i> Open to relocation and remote roles</p>
+      <h1><small>Hi, I'm</small><br><span class="glitch" data-text="RAJASEKAR">RAJASEKAR</span></h1>
+      <h2><span id="typed">Junior DevOps Engineer</span><b class="cursor">_</b></h2>
+      <p class="lead">I turn a code change into a live website on AWS with Jenkins, Docker, Terraform and Ansible, backed by 3 years of technical support for Amazon devices and digital services.</p>
+      <div class="buttons"><a class="btn primary" href="#pipeline">⚡ Launch my pipeline</a><a class="btn" href="#resume">Resume</a></div>
+    </div>
+    <div class="orbit" aria-label="Tools I use">
+      <div class="core">Dev<br>Ops</div>
+      <div class="ring r1"><span style="--i:0;--n:3">AWS</span><span style="--i:1;--n:3">Docker</span><span style="--i:2;--n:3">Jenkins</span></div>
+      <div class="ring r2"><span style="--i:0;--n:5">Terraform</span><span style="--i:1;--n:5">Ansible</span><span style="--i:2;--n:5">Git</span><span style="--i:3;--n:5">Linux</span><span style="--i:4;--n:5">GitHub</span></div>
+    </div>
+  </section>
+
+  <div class="stats reveal">
+    <div><strong data-count="3">3</strong><span>Years in tech support</span></div>
+    <div><strong data-count="6">6</strong><span>Pipeline stages</span></div>
+    <div><strong data-count="2">2</strong><span>Cloud projects</span></div>
+    <div><strong data-count="5">5</strong><span>Weekly metrics tracked</span></div>
+  </div>
+
+  <section id="pipeline" class="reveal">
+    <h3>Press Build Now</h3>
+    <p class="sub">A replay of the six stages in my TechHub pipeline, simulated in your browser.</p>
+    <button class="btn primary" id="build">▶ Build Now</button>
+    <ol class="stages">
+      <li data-log="git: downloading the main branch">Clone</li>
+      <li data-log="checking docker, terraform, ansible, curl">Check tools</li>
+      <li data-log="building the image and pushing to Docker Hub">Docker</li>
+      <li data-log="terraform apply: creating or confirming the server">Terraform</li>
+      <li data-log="ansible: waiting for SSH, then deploying the container">Ansible</li>
+      <li data-log="curl: checking /api/health and the home page">Verify</li>
+    </ol>
+    <pre id="console" aria-live="polite">Waiting for a build...</pre>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h3>Toolbox</h3>
+    <div class="grid two">
+      <div class="card"><h4>CI/CD and automation</h4><ul class="chips"><li>Jenkins</li><li>Terraform</li><li>Ansible</li><li>Git</li><li>GitHub</li></ul></div>
+      <div class="card"><h4>Containers and OS</h4><ul class="chips"><li>Docker</li><li>Docker Hub</li><li>Linux (Ubuntu)</li></ul></div>
+      <div class="card"><h4>AWS</h4><ul class="chips"><li>EC2</li><li>IAM</li><li>S3</li><li>Lambda</li><li>SQS</li><li>SNS</li><li>DynamoDB</li><li>RDS</li><li>CloudWatch</li><li>VPC basics</li></ul></div>
+      <div class="card"><h4>Also familiar with</h4><ul class="chips"><li>Python (Flask)</li><li>Shell scripting</li><li>Kubernetes basics</li><li>GitHub Actions</li></ul></div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h3>Projects</h3>
+    <article class="card">
+      <h4>TechHub: Automated E-Commerce Deployment on AWS</h4>
+      <p>A demo online store that goes from GitHub to a live EC2 server with one click.</p>
+      <ol class="flow"><li>GitHub</li><li>Jenkins</li><li>Docker Hub</li><li>Terraform</li><li>Ansible</li><li>AWS EC2</li></ol>
+      <details><summary>Problems I solved</summary>
+        <ul><li><b>invalid reference format:</b> used the Docker username only</li><li><b>InvalidGroup.Duplicate:</b> used a new security group name</li><li><b>no space left on device:</b> enlarged the disk and updated .dockerignore</li><li><b>Missing ec2-ssh-key:</b> added the SSH key credential in Jenkins</li></ul>
+      </details>
+      <a class="btn" href="https://github.com/Rajasekar-VJ/Tech_Store_Project" target="_blank" rel="noopener">View code on GitHub</a>
+    </article>
+    <article class="card">
+      <h4>AWS-Based Food Microservices Website</h4>
+      <p>An event-driven architecture that uses six AWS services.</p>
+      <ol class="flow"><li>EC2</li><li>SQS</li><li>Lambda</li><li>DynamoDB</li><li>RDS</li><li>SNS</li></ol>
+      <ul><li>SQS absorbs order spikes and Lambda validates orders</li><li>DynamoDB holds menus and carts, RDS holds payments and order history</li><li>SNS sends SMS alerts and kitchen updates</li></ul>
+    </article>
+  </section>
+
+  <section id="experience" class="reveal">
+    <h3>Experience</h3>
+    <div class="card timeline">
+      <h4>Technical Support Associate</h4>
+      <p class="muted">Sutherland, D2 Technical Support Team | 3 years, present</p>
+      <ul>
+        <li>Troubleshoot Fire TV Stick, Amazon Echo and Kindle issues</li>
+        <li>Resolve Prime Video playback and Prime Gaming entitlement problems</li>
+        <li>Use the AC3 tool in daily support work, working to meet five performance metrics week on week</li>
+        <li>Perform root cause analysis and manage incident tickets within SLAs</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="resume" class="reveal">
+    <h3>Resume</h3>
+    <div class="buttons"><a class="btn primary" id="download" href="Rajasekar_Resume.pdf" download>⬇ Download resume (PDF)</a></div>
+    <p class="sub" id="dlnote" role="status"></p>
+    <img class="paper" src="resume-preview.png" alt="Preview of R Rajasekar's one-page resume">
+  </section>
+
+  <section id="contact" class="reveal">
+    <h3>Let's work together</h3>
+    <p class="sub">I'm looking for Junior DevOps, Cloud Engineer and AWS Cloud Support roles.</p>
+    <div class="grid two">
+      <div class="card"><h4>Email</h4><a href="mailto:sekarvj05@gmail.com">sekarvj05@gmail.com</a></div>
+      <div class="card" id="phonecard" hidden><h4>Phone</h4><a id="phone"></a></div>
+      <div class="card"><h4>LinkedIn</h4><a href="https://www.linkedin.com/in/raja-sekar-0652a8262/" target="_blank" rel="noopener">raja-sekar-0652a8262</a></div>
+      <div class="card"><h4>GitHub</h4><a href="https://github.com/Rajasekar-VJ" target="_blank" rel="noopener">Rajasekar-VJ</a></div>
+    </div>
+  </section>
+</main>
+<footer>&copy; 2026 R Rajasekar</footer>
+<script src="script.js"></script>
+</body>
+</html>
